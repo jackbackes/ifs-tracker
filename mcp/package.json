@@ -1,0 +1,30 @@
+{
+  "name": "ifs-tracker-mcp",
+  "private": true,
+  "version": "0.1.0",
+  "description": "MCP server exposing IFS Tracker commands (parts, relationships, check-ins, sessions) over a JSON data file.",
+  "type": "module",
+  "bin": {
+    "ifs-tracker-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p .",
+    "prestart": "npm run build",
+    "start": "node --env-file-if-exists=.env dist/index.js --http",
+    "start:stdio": "node --env-file-if-exists=.env dist/index.js",
+    "predev": "npm run build",
+    "dev": "node --env-file-if-exists=.env dist/index.js --http",
+    "watch": "tsc -p . --watch",
+    "bridge:smoketest": "node scripts/bridge-smoketest.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "@types/ws": "^8.18.1",
+    "ws": "^8.20.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^20.16.10",
+    "typescript": "^5.6.2"
+  }
+}

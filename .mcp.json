@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "ifs-tracker": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["C:/Users/jwbac/dev/IFS/mcp/dist/index.js"],
+      "env": {
+        "IFS_DATA_FILE": "C:/Users/jwbac/ifs-tracker.json"
+      }
+    }
+  }
+}

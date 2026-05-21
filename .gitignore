@@ -1,0 +1,15 @@
+node_modules
+dist
+dist-ssr
+*.local
+.vite
+.DS_Store
+*.log
+
+# MCP server local TLS material — never commit
+mcp/certs/
+*.pem
+*.key
+
+# Local env overrides for the MCP server (paths/ports/cert locations)
+mcp/.env
